@@ -16,5 +16,5 @@ hl.layer_rule({
     },
     blur         = true,
     blur_popups  = true,
-    ignore_alpha = 0.1,
+    ignore_alpha = 0.2,
 })
