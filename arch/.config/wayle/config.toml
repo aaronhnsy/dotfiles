@@ -49,6 +49,7 @@ show = true
 [general]
 font-mono = "CaskaydiaMono Nerd Font Mono"
 font-sans = "CaskaydiaMono Nerd Font"
+color-icons = "prefer"
 
 [modules.bluetooth]
 label-show = false
