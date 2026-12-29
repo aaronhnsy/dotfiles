@@ -18,7 +18,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name    = "wayle-setting-menu-opacity",
-    match   = { class = "com.wayle.settings" },
-    opacity = "1.0 override",
+    name = "discord-border-colour",
+    match = { class = "^.*(Discord).*$" },
+    border_color = "rgb(ffffff)",
 })

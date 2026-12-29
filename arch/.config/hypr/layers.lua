@@ -1,5 +1,5 @@
 hl.layer_rule({
-    name  = "rofi-blur-and-dim",
+    name  = "rofi-blur",
     match = {
         namespace = "^(rofi.*)$"
     },
@@ -16,5 +16,5 @@ hl.layer_rule({
     },
     blur         = true,
     blur_popups  = true,
-    ignore_alpha = 0.1,
+    ignore_alpha = 0.14,
 })

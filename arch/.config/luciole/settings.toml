@@ -3,23 +3,79 @@ schema_version = 1
 [browser]
 always_show_status_bar = true
 always_show_tab_bar = false
+background_opacity = 0.8
 chooser_show_preview = true
 color_scheme = "dark"
+column_order = [
+    "type",
+    "size",
+    "items",
+    "created",
+    "accessed",
+    "modified",
+    "owner",
+    "group",
+    "permissions",
+    "location",
+    "dimensions",
+    "duration",
+    "bit_rate",
+    "audio_codec",
+    "video_codec",
+    "date_photographed",
+    "width",
+    "height",
+    "orientation",
+    "album",
+    "artist",
+    "genre",
+    "release_year",
+    "track",
+    "aspect_ratio",
+    "color_space",
+    "frame_rate",
+    "pixel_format"
+]
+compact_menus = false
 corner_radius_scale = 1.5
 directories_first = true
-hidden_last = false
-preview_width = 504
+group_by = "none"
+miller_column_width = 340
+preview_width = 500
 show_accessed_column = false
+show_album_column = false
+show_artist_column = false
+show_aspect_ratio_column = false
+show_audio_codec_column = false
+show_bit_rate_column = false
+show_color_space_column = false
 show_created_column = true
+show_date_photographed_column = false
+show_dimensions_column = false
+show_duration_column = false
+show_frame_rate_column = false
+show_genre_column = false
 show_group_column = false
+show_height_column = false
 show_hidden = true
+show_items_column = true
 show_location_column = false
-show_modified_column = false
+show_modified_column = true
+show_orientation_column = false
 show_owner_column = true
 show_permanent_deletion = true
 show_permissions_column = false
+show_pixel_format_column = false
+show_preview = true
+show_release_year_column = false
+show_sidebar = true
 show_size_column = true
+show_track_column = false
 show_type_column = true
+show_video_codec_column = false
+show_width_column = false
 sidebar_width = 200
+single_click_location_edit = true
 sort_by = "name"
 sort_descending = false
+view_mode = "miller"

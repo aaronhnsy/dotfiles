@@ -56,7 +56,7 @@ hl.config({
             size               = 2,
             passes             = 3,
             popups             = true,
-            popups_ignorealpha = 0.0,
+            popups_ignorealpha = 0.14,
         },
         -- window shadow
         shadow = {
