@@ -9,6 +9,8 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wayle panel start")
     hl.exec_cmd("cursor-clip --daemon")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("openrgb --startminimized --config /home/aaronhnsy/.config/OpenRGB")
+    hl.exec_cmd("hyprpm reload")
 end)
 
 hl.config({

@@ -1,7 +1,7 @@
 hl.monitor({
     output   = "DP-1",
     mode     = "2560x1440@165.0",
-    position = "0x0",
+    position = "1920x0",
     scale    = 1,
     bitdepth = 10,
 })
@@ -14,7 +14,7 @@ hl.workspace_rule({ monitor = "DP-1", workspace = "5"  })
 hl.monitor({
     output   = "DP-2",
     mode     = "1920x1080@165.0",
-    position = "2560x180",
+    position = "0x180",
     scale    = 1,
     bitdepth = 10,
 })

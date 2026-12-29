@@ -4,6 +4,7 @@ schema_version = 1
 always_show_status_bar = true
 always_show_tab_bar = false
 chooser_show_preview = true
+color_scheme = "dark"
 corner_radius_scale = 1.5
 directories_first = true
 hidden_last = false

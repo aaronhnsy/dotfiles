@@ -32,6 +32,9 @@ hl.env("CUDA_DISABLE_PERF_BOOST", "0")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 
+-- gtk
+hl.env("GDK_WAYLAND_DISABLE", "ext_background_effect_manager_v1")
+
 -- cursor
 hl.env("HYPRCURSOR_THEME", "oblique-cursor-dark")
 hl.env("HYPRCURSOR_SIZE", "24")
