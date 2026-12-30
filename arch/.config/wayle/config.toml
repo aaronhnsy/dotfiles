@@ -69,6 +69,7 @@ active-color = "fg-default"
 occupied-color = "fg-subtle"
 container-bg-color = "bg-base"
 border-color = "transparent"
+show-special = false
 
 [modules.media]
 icon-type = "spinning-disc"

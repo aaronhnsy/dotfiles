@@ -30,8 +30,6 @@ hl.bind("SUPER + J", hl.dsp.window.pseudo())
 
 -- close current window
 hl.bind("SUPER + C", hl.dsp.window.close())
--- exit hyprland
-hl.bind("SUPER + M", hl.dsp.exec_cmd("hyprctl dispatch 'hl.dsp.exit()'"))
 
 -- focus windows with arrow keys
 hl.bind("SUPER + left",  hl.dsp.focus({ direction = "left"  }))
@@ -91,3 +89,7 @@ end
 
 hl.bind("SUPER + SHIFT + left",  step_workspace(-1), { repeating = true })
 hl.bind("SUPER + SHIFT + right", step_workspace(1),  { repeating = true })
+
+-- toggle special workspaces
+hl.bind("SUPER + D", hl.dsp.workspace.toggle_special("discord"))
+hl.bind("SUPER + M", hl.dsp.workspace.toggle_special("cider"))

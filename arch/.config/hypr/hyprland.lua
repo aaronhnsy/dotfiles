@@ -6,7 +6,7 @@ require("input")
 require("animations")
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("wayle panel start")
+    hl.exec_cmd("/home/aaronhnsy/.local/share/cargo/bin/wayle panel start")
     hl.exec_cmd("cursor-clip --daemon")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd("openrgb --startminimized --config /home/aaronhnsy/.config/OpenRGB")

@@ -5,11 +5,11 @@ hl.monitor({
     scale    = 1,
     bitdepth = 10,
 })
-hl.workspace_rule({ monitor = "DP-1", workspace = "1", default = true })
-hl.workspace_rule({ monitor = "DP-1", workspace = "2"  })
-hl.workspace_rule({ monitor = "DP-1", workspace = "3"  })
-hl.workspace_rule({ monitor = "DP-1", workspace = "4"  })
-hl.workspace_rule({ monitor = "DP-1", workspace = "5"  })
+hl.workspace_rule({ monitor = "DP-1", workspace = "6", default = true })
+hl.workspace_rule({ monitor = "DP-1", workspace = "7"  })
+hl.workspace_rule({ monitor = "DP-1", workspace = "8"  })
+hl.workspace_rule({ monitor = "DP-1", workspace = "9"  })
+hl.workspace_rule({ monitor = "DP-1", workspace = "10" })
 
 hl.monitor({
     output   = "DP-2",
@@ -18,8 +18,8 @@ hl.monitor({
     scale    = 1,
     bitdepth = 10,
 })
-hl.workspace_rule({ monitor = "DP-2", workspace = "6", default = true })
-hl.workspace_rule({ monitor = "DP-2", workspace = "7"  })
-hl.workspace_rule({ monitor = "DP-2", workspace = "8"  })
-hl.workspace_rule({ monitor = "DP-2", workspace = "9"  })
-hl.workspace_rule({ monitor = "DP-2", workspace = "10" })
+hl.workspace_rule({ monitor = "DP-2", workspace = "1", default = true })
+hl.workspace_rule({ monitor = "DP-2", workspace = "2"  })
+hl.workspace_rule({ monitor = "DP-2", workspace = "3"  })
+hl.workspace_rule({ monitor = "DP-2", workspace = "4"  })
+hl.workspace_rule({ monitor = "DP-2", workspace = "5"  })
