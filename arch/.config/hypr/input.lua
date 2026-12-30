@@ -16,7 +16,7 @@ hl.config({
 
 -- open app launcher
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("pkill rofi || rofi -show"), { bypass = true })
--- hyprspace
+-- open tab switcher
 hl.bind("SUPER + TAB", function() hl.plugin.overview.toggle() end)
 
 -- fullscreen current window
@@ -27,7 +27,6 @@ hl.bind("SUPER + G", hl.dsp.window.fullscreen({ mode = "maximized", action = "to
 hl.bind("SUPER + H", hl.dsp.window.float({ action = "toggle" }))
 -- pseudotile current window
 hl.bind("SUPER + J", hl.dsp.window.pseudo())
-
 -- close current window
 hl.bind("SUPER + C", hl.dsp.window.close())
 
@@ -36,22 +35,34 @@ hl.bind("SUPER + left",  hl.dsp.focus({ direction = "left"  }))
 hl.bind("SUPER + right", hl.dsp.focus({ direction = "right" }))
 hl.bind("SUPER + up",    hl.dsp.focus({ direction = "up"    }))
 hl.bind("SUPER + down",  hl.dsp.focus({ direction = "down"  }))
-
 -- resize windows with arrow keys
 hl.bind("SUPER + CTRL + left",  hl.dsp.layout("colresize -conf"))
 hl.bind("SUPER + CTRL + right", hl.dsp.layout("colresize +conf"))
-
--- focus/move windows with number keys
+-- focus workspaces / move windows with number keys
 for i = 1, 10 do
     local key = i % 10
     hl.bind("SUPER + " .. key,         hl.dsp.focus({ workspace = i }))
     hl.bind("SUPER + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
+-- focus workspaces with arrow keys
+local function step_workspace(dir)
+    return function()
+        local active = hl.get_active_workspace()
+        if not active then return end
+
+        local target = active.id + dir
+        if target >= 1 and target <= 10 then
+            hl.dispatch(hl.dsp.focus({ workspace = tostring(target) }))
+        end
+    end
+end
+
+hl.bind("SUPER + SHIFT + left",  step_workspace(-1), { repeating = true })
+hl.bind("SUPER + SHIFT + right", step_workspace(1),  { repeating = true })
 
 -- scroll columns with mouse wheel
 hl.bind("SUPER + mouse_down", hl.dsp.layout("move -col"))
 hl.bind("SUPER + mouse_up",   hl.dsp.layout("move +col"))
-
 -- move / resize windows with the mouse
 hl.bind("SUPER + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind("SUPER + mouse:273", hl.dsp.window.resize(), { mouse = true })
@@ -73,22 +84,6 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"),     { locked = true 
 hl.bind("SUPER + PRINT",         hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
 hl.bind("SUPER + CTRL + PRINT",  hl.dsp.exec_cmd("hyprshot -m window -o ~/Pictures/Screenshots"))
 hl.bind("SUPER + SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
-
--- select workspace with arrow keys
-local function step_workspace(dir)
-    return function()
-        local active = hl.get_active_workspace()
-        if not active then return end
-
-        local target = active.id + dir
-        if target >= 1 and target <= 10 then
-            hl.dispatch(hl.dsp.focus({ workspace = tostring(target) }))
-        end
-    end
-end
-
-hl.bind("SUPER + SHIFT + left",  step_workspace(-1), { repeating = true })
-hl.bind("SUPER + SHIFT + right", step_workspace(1),  { repeating = true })
 
 -- toggle special workspaces
 hl.bind("SUPER + D", hl.dsp.workspace.toggle_special("discord"))
