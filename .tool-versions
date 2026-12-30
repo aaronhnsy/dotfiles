@@ -1,0 +1,4 @@
+gradle 9.9.4
+java temurin-25.0.5+100000002.0.LTS
+maven 3.10.3
+nodejs 26.15.1
